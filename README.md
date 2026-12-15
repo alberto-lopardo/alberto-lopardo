@@ -1,69 +1,31 @@
-# 👋 Hola, soy Alberto Lopardo
+# Alberto Lopardo
+### Especialista en Acústica y Análisis de Señales
+**Ruido ambiental (ISO 1996) · Ruido radiado submarino URN (ISO 17208-3 / OMI) · Python para datos acústicos**
 
-## 🔊 Especialista en Acústica y Análisis de Señales
-
-**Ruido Ambiental & URN | Data Science aplicado a Acústica**
-
-📍 Argentina | 🔗 [LinkedIn](https://linkedin.com/in/alberto-lopardo-acustica) | 📧 lopardo.data.analyst@gmail.com
-
----
-
-### 🔬 Sobre mí
-
-Soy un especialista en acústica con experiencia integral en **medición y análisis de señales**, combinando:
-- ✅ **Ruido Radiado Submarino (URN)** bajo normas ISO/OMI
-- ✅ **Acústica Ambiental** (ISO 1996, DS 38/11 Chile, Ley 1540 CABA)
-- ✅ **Data Science** (Python, Pandas, SciPy, Librosa, SQL, Tableau)
-
-Desarrollo herramientas de automatización para el procesamiento de grandes volúmenes de datos acústicos, validación metrológica y detección de eventos atípicos.
+Argentina · Disponible para campañas en Argentina y exterior, y trabajo remoto
+[LinkedIn](https://www.linkedin.com/in/alberto-lopardo-acustica) · [CORREO-PROFESIONAL-ACUSTICA] · [CV en PDF]([COMPLETAR: enlace al CV])
 
 ---
 
-### 🛠️ Stack Tecnológico
+## Qué hago
+- **Ruido ambiental:** monitoreo continuo, estadísticos (Leq, L10, L90, Lmax), bandas de tercio de octava y mapas de ruido.
+- **Ruido radiado submarino (URN):** campañas a bordo, cadenas de medición con hidrófonos, análisis espectral e informes conforme a ISO 17208-3 y directrices de la OMI.
+- **Automatización con Python:** limpieza, análisis y validación metrológica de grandes volúmenes de datos acústicos.
 
-| Categoría | Herramientas |
-|-----------|--------------|
-| **Lenguajes** | Python, SQL |
-| **Acústica** | SciPy, Librosa, NumPy |
-| **Data** | Pandas, Matplotlib, Seaborn |
-| **Visualización** | Tableau, Plotly |
-| **Normativas** | ISO 1996, IEC 61672, ISO 266, OMI/URN |
+## Proyectos de portafolio
+> Todos usan **datos sintéticos** con fines demostrativos. No provienen de clientes ni de empleadores.
 
----
+| Proyecto | Qué resuelve | Herramientas |
+|---|---|---|
+| [**Monitoreo de ruido ambiental urbano**](https://github.com/alberto-lopardo/monitoreo-ruido-ambiental-urbano) | Campaña de 7 días: Leq/L10/L90/Lmax, perfil horario, tercio de octava y detección de eventos atípicos | Python, NumPy, Pandas, Matplotlib |
+| [**Mapa de ruido urbano (ISO 9613-2)**](https://github.com/alberto-lopardo/mapa-ruido-urbano) | Propagación de una fuente vial y una industrial, isófonas y zonas de excedencia | Python, GeoJSON, QGIS/GeoLibre |
+| [**Análisis espectral y ponderación A**](https://github.com/alberto-lopardo/analisis-espectral-ponderacion-a) | Filtro A (IEC 61672-1) desde la función de transferencia, FFT, espectrograma, evento impulsivo | SciPy, Librosa |
+| [**Validación metrológica de campaña**](https://github.com/alberto-lopardo/validacion-metrologica-acustica) | Control de deriva de calibración pre/post y carta de control I-MR | Python, Pandas |
 
-### 📂 Proyectos Destacados
+## Normas con las que trabajo
+`ISO 1996-1/-2` · `ISO 9613-2` · `IEC 61672-1` · `ISO 266` · `ISO 17208-3` · `Directrices OMI (URN)` · `ISO/IEC 17025 (trazabilidad)`
+Normativa local según el proyecto: [COMPLETAR: p. ej. Ley 1540 CABA, DS 38/11 Chile, IRAM 4062. Cita solo las que hayas aplicado o estudiado].
 
-#### 🔹 **Detección de Eventos en Monitoreo Ambiental**
-Automatización de análisis de series temporales de ruido ambiental continuo (7-30 días) con detección de eventos impulsivos nocturnos (criterio ISO 1996-2: Lmax-L90 > 15dB).
-
-🔗 [Ver Proyecto A](https://github.com/alberto-lopardo/monitoreo-ruido-ambiental-urbano)
-
-####  **Análisis Espectral y Ponderación A**
-Implementación del filtro de ponderación A según IEC 61672-1, análisis FFT y cálculo de bandas de tercio de octava (ISO 266).
-
- [Ver Proyecto B](https://github.com/alberto-lopardo/analisis-espectral-ponderacion-a)
-
-#### 🔹 **Validación Metrológica Automatizada**
-Validación automática de campañas de medición según criterios ISO 17025 e IEC 61672 (deriva de calibración, tolerancias).
-
- [Ver Proyecto C](https://github.com/alberto-lopardo/validacion-metrologica-acustica)
-
----
-
-### 📊 Estadísticas de GitHub
-
-![Estadísticas](https://github-readme-stats.vercel.app/api?username=alberto-lopardo&show_icons=true&theme=radical)
-
----
-
-###  Contacto
-
-¿Interesado en colaborar en proyectos de acústica ambiental o automatización de análisis de datos?
-
-💼 **Disponibilidad:** Campañas de campo en Argentina + Trabajo remoto internacional  
-📧 **Email:** lopardo.data.analyst@gmail.com  
- **LinkedIn:** [linkedin.com/in/alberto-lopardo-acustica](https://linkedin.com/in/alberto-lopardo-acustica)
-
----
-
-⚠️ **Aviso Legal:** Todos los proyectos en este perfil son de portafolio personal, desarrollados con datos 100% sintéticos o de dominio público con fines educativos. No guardan relación con proyectos reales, clientes o empleadores actuales/anteriores.
+## Contacto
+¿Necesitas una medición, un análisis o una consultoría en ruido ambiental o URN?
+Escríbeme por [LinkedIn](https://www.linkedin.com/in/alberto-lopardo-acustica) o a [CORREO-PROFESIONAL-ACUSTICA].
